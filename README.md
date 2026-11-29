@@ -2,7 +2,7 @@
 
 [🇬🇧 English](README.md) | [🇷🇺 Русский](README.ru.md) | [🇺🇿 O'zbekcha](README.uz.md)
 
-`uzc` is the command-line interface for [UzCloud](https://uzcloud.uz/). It manages virtual machines, volumes, networks, Kubernetes clusters, load balancers, DNS and billing through the same API (and the same API client) as the [Terraform provider](https://registry.terraform.io/providers/telecom-cloud-uzcloud/uzcloud/latest).
+`uzc` is the command-line interface for [UzCloud](https://uzcloud.uz/). It manages virtual machines, volumes, networks, Kubernetes clusters, load balancers and billing through the same API (and the same API client) as the [Terraform provider](https://registry.terraform.io/providers/telecom-cloud-uzcloud/uzcloud/latest).
 
 ## Install
 
@@ -11,7 +11,7 @@ Download the archive for your platform from [Releases](https://github.com/Teleco
 macOS and Linux:
 
 ```bash
-VERSION=1.0.3
+VERSION=1.0.4
 OS=darwin      # or linux
 ARCH=arm64     # or amd64
 curl -LO https://github.com/Telecom-Cloud-UzCloud/uzcloud-cli/releases/download/v$VERSION/uzcloud_cli_${VERSION}_${OS}_${ARCH}.tar.gz
@@ -91,7 +91,6 @@ uzc vm get web-1 -o yaml
 | `network` | `list`, `get`, `create`, `update`, `delete`, `egress …`, `router …`, `vpn-user …` |
 | `vpc` | `list`, `get`, `create`, `rename`, `restart`, `delete`, `acl …` |
 | `ip` | `list`, `get`, `create`, `delete`, `static-nat`, `firewall …`, `forward …`, `vpn …` |
-| `dns` | `list`, `get`, `create`, `delete`, `add-record` |
 | `k8s` | `list`, `get`, `create`, `start`, `stop`, `resize`, `delete` |
 | `lb` | `list`, `get`, `create`, `add-rule`, `attach`, `delete` |
 | `autoscale` | `list`, `get`, `enable`, `disable`, `resize`, `set-template`, `delete` |

@@ -2,7 +2,7 @@
 
 [🇬🇧 English](README.md) | [🇷🇺 Русский](README.ru.md) | [🇺🇿 O'zbekcha](README.uz.md)
 
-`uzc` это консольная утилита для [UzCloud](https://uzcloud.uz/). Управляет виртуальными машинами, дисками, сетями, кластерами Kubernetes, балансировщиками, DNS и биллингом. Работает через тот же API и тот же API-клиент, что и [Terraform-провайдер](https://registry.terraform.io/providers/telecom-cloud-uzcloud/uzcloud/latest).
+`uzc` это консольная утилита для [UzCloud](https://uzcloud.uz/). Управляет виртуальными машинами, дисками, сетями, кластерами Kubernetes, балансировщиками и биллингом. Работает через тот же API и тот же API-клиент, что и [Terraform-провайдер](https://registry.terraform.io/providers/telecom-cloud-uzcloud/uzcloud/latest).
 
 ## Установка
 
@@ -11,7 +11,7 @@
 macOS и Linux:
 
 ```bash
-VERSION=1.0.3
+VERSION=1.0.4
 OS=darwin      # или linux
 ARCH=arm64     # или amd64
 curl -LO https://github.com/Telecom-Cloud-UzCloud/uzcloud-cli/releases/download/v$VERSION/uzcloud_cli_${VERSION}_${OS}_${ARCH}.tar.gz

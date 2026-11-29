@@ -2,7 +2,7 @@
 
 [🇬🇧 English](README.md) | [🇷🇺 Русский](README.ru.md) | [🇺🇿 O'zbekcha](README.uz.md)
 
-`uzc` bu [UzCloud](https://uzcloud.uz/) uchun buyruqlar qatori utilitasi. U virtual mashinalar, disklar, tarmoqlar, Kubernetes klasterlari, yuk balansirovkachilari, DNS va billingni boshqaradi. [Terraform provayderi](https://registry.terraform.io/providers/telecom-cloud-uzcloud/uzcloud/latest) bilan bir xil API va bir xil API-mijoz orqali ishlaydi.
+`uzc` bu [UzCloud](https://uzcloud.uz/) uchun buyruqlar qatori utilitasi. U virtual mashinalar, disklar, tarmoqlar, Kubernetes klasterlari, yuk balansirovkachilari va billingni boshqaradi. [Terraform provayderi](https://registry.terraform.io/providers/telecom-cloud-uzcloud/uzcloud/latest) bilan bir xil API va bir xil API-mijoz orqali ishlaydi.
 
 ## O'rnatish
 
@@ -11,7 +11,7 @@
 macOS va Linux:
 
 ```bash
-VERSION=1.0.3
+VERSION=1.0.4
 OS=darwin      # yoki linux
 ARCH=arm64     # yoki amd64
 curl -LO https://github.com/Telecom-Cloud-UzCloud/uzcloud-cli/releases/download/v$VERSION/uzcloud_cli_${VERSION}_${OS}_${ARCH}.tar.gz
