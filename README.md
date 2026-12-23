@@ -11,7 +11,7 @@ Download the archive for your platform from [Releases](https://github.com/Teleco
 macOS and Linux:
 
 ```bash
-VERSION=1.5.1
+VERSION=1.5.2
 OS=darwin      # or linux
 ARCH=arm64     # or amd64
 curl -LO https://github.com/Telecom-Cloud-UzCloud/uzcloud-cli/releases/download/v$VERSION/uzcloud_cli_${VERSION}_${OS}_${ARCH}.tar.gz
