@@ -11,7 +11,7 @@
 macOS va Linux:
 
 ```bash
-VERSION=1.0.4
+VERSION=1.0.5
 OS=darwin      # yoki linux
 ARCH=arm64     # yoki amd64
 curl -LO https://github.com/Telecom-Cloud-UzCloud/uzcloud-cli/releases/download/v$VERSION/uzcloud_cli_${VERSION}_${OS}_${ARCH}.tar.gz
@@ -42,7 +42,7 @@ uzc region list
 uzc plan list                  # standart regiondagi VM tariflari
 uzc template list
 uzc ssh-key create laptop      # ~/.ssh/id_ed25519.pub ni yuklaydi
-uzc vm create web-1 --template ubuntu-22-04 --plan box2cm2 --ssh-key laptop --wait
+uzc vm create web-1 --template ubuntu-2404 --plan optimal-line-2 --volume-plan standard-4 --ssh-key laptop --wait
 uzc vm list
 ```
 
@@ -60,6 +60,9 @@ Ustuvorlik tartibi: **flag -> muhit o'zgaruvchisi -> profil**.
 | Billing sikli    | `--billing-cycle`  | `UZC_BILLING_CYCLE`  |
 | Profil           | `--profile`, `-p`  | `UZC_PROFILE`        |
 | Konfiguratsiya fayli | `--config`     | `UZC_CONFIG`         |
+| Debug jurnali    | `--debug`          | `UZC_DEBUG`          |
+
+`--debug` barcha API so'rovlari va javoblarini stderr ga yozadi. Tokenlar, parollar va kalitlar yashiriladi.
 
 O'zgaruvchilar nomlari Terraform provayderi bilan bir xil, shuning uchun ikkala vosita bitta muhitdan foydalana oladi. Profillar `<user config dir>/uzcloud/config.yaml` faylida `0600` huquqlari bilan saqlanadi.
 

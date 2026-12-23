@@ -11,7 +11,7 @@ Download the archive for your platform from [Releases](https://github.com/Teleco
 macOS and Linux:
 
 ```bash
-VERSION=1.0.4
+VERSION=1.0.5
 OS=darwin      # or linux
 ARCH=arm64     # or amd64
 curl -LO https://github.com/Telecom-Cloud-UzCloud/uzcloud-cli/releases/download/v$VERSION/uzcloud_cli_${VERSION}_${OS}_${ARCH}.tar.gz
@@ -42,7 +42,7 @@ uzc region list
 uzc plan list                  # VM plans in the default region
 uzc template list
 uzc ssh-key create laptop      # uploads ~/.ssh/id_ed25519.pub
-uzc vm create web-1 --template ubuntu-22-04 --plan box2cm2 --ssh-key laptop --wait
+uzc vm create web-1 --template ubuntu-2404 --plan optimal-line-2 --volume-plan standard-4 --ssh-key laptop --wait
 uzc vm list
 ```
 
@@ -60,6 +60,9 @@ Settings are resolved in this order: **flag → environment variable → profile
 | Billing cycle  | `--billing-cycle`  | `UZC_BILLING_CYCLE`  |
 | Profile        | `--profile`, `-p`  | `UZC_PROFILE`        |
 | Config file    | `--config`         | `UZC_CONFIG`         |
+| Debug log      | `--debug`          | `UZC_DEBUG`          |
+
+`--debug` logs every API request and response to stderr with tokens, passwords and keys masked.
 
 The variable names match the Terraform provider's, so both tools can share one environment. Profiles live in `<user config dir>/uzcloud/config.yaml` (`~/.config/uzcloud` on Linux, `~/Library/Application Support/uzcloud` on macOS), written with `0600` permissions.
 

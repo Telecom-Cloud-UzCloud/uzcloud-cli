@@ -11,7 +11,7 @@
 macOS и Linux:
 
 ```bash
-VERSION=1.0.4
+VERSION=1.0.5
 OS=darwin      # или linux
 ARCH=arm64     # или amd64
 curl -LO https://github.com/Telecom-Cloud-UzCloud/uzcloud-cli/releases/download/v$VERSION/uzcloud_cli_${VERSION}_${OS}_${ARCH}.tar.gz
@@ -42,7 +42,7 @@ uzc region list
 uzc plan list                  # тарифы ВМ в регионе по умолчанию
 uzc template list
 uzc ssh-key create laptop      # загрузит ~/.ssh/id_ed25519.pub
-uzc vm create web-1 --template ubuntu-22-04 --plan box2cm2 --ssh-key laptop --wait
+uzc vm create web-1 --template ubuntu-2404 --plan optimal-line-2 --volume-plan standard-4 --ssh-key laptop --wait
 uzc vm list
 ```
 
@@ -60,6 +60,9 @@ uzc vm list
 | Биллинг-цикл    | `--billing-cycle`  | `UZC_BILLING_CYCLE`  |
 | Профиль         | `--profile`, `-p`  | `UZC_PROFILE`        |
 | Файл конфига    | `--config`         | `UZC_CONFIG`         |
+| Отладочный лог  | `--debug`          | `UZC_DEBUG`          |
+
+`--debug` пишет в stderr все запросы и ответы API. Токены, пароли и ключи в нем скрыты.
 
 Имена переменных совпадают с Terraform-провайдером, поэтому оба инструмента могут работать от одного окружения. Профили хранятся в `<user config dir>/uzcloud/config.yaml` с правами `0600`.
 
