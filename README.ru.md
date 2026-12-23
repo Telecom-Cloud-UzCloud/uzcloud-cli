@@ -11,7 +11,7 @@
 macOS и Linux:
 
 ```bash
-VERSION=1.0.5
+VERSION=1.1.0
 OS=darwin      # или linux
 ARCH=arm64     # или amd64
 curl -LO https://github.com/Telecom-Cloud-UzCloud/uzcloud-cli/releases/download/v$VERSION/uzcloud_cli_${VERSION}_${OS}_${ARCH}.tar.gz

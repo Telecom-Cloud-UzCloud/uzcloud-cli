@@ -11,7 +11,7 @@ Download the archive for your platform from [Releases](https://github.com/Teleco
 macOS and Linux:
 
 ```bash
-VERSION=1.0.5
+VERSION=1.1.0
 OS=darwin      # or linux
 ARCH=arm64     # or amd64
 curl -LO https://github.com/Telecom-Cloud-UzCloud/uzcloud-cli/releases/download/v$VERSION/uzcloud_cli_${VERSION}_${OS}_${ARCH}.tar.gz
@@ -88,7 +88,7 @@ uzc vm get web-1 -o yaml
 
 | Group | Commands |
 |---|---|
-| `vm` | `list`, `get`, `create`, `start`, `stop`, `reboot`, `reset`, `delete`, `rename`, `resize`, `reinstall`, `set-password`, `set-user-data`, `add-network`, `tag`, `logs` |
+| `vm` | `list`, `get`, `create`, `start`, `stop`, `reboot`, `reset`, `delete`, `rename`, `resize`, `reinstall`, `set-password`, `set-user-data`, `add-network`, `remove-network`, `set-default-network`, `tag`, `logs` |
 | `snapshot` | `list`, `get`, `create`, `revert`, `delete`, `backup …` |
 | `volume` | `list`, `get`, `create`, `attach`, `detach`, `delete`, `snapshot …`, `backup …` |
 | `network` | `list`, `get`, `create`, `update`, `delete`, `egress …`, `router …`, `vpn-user …` |
