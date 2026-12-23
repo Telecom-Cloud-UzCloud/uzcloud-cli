@@ -11,7 +11,7 @@ Download the archive for your platform from [Releases](https://github.com/Teleco
 macOS and Linux:
 
 ```bash
-VERSION=1.2.0
+VERSION=1.3.0
 OS=darwin      # or linux
 ARCH=arm64     # or amd64
 curl -LO https://github.com/Telecom-Cloud-UzCloud/uzcloud-cli/releases/download/v$VERSION/uzcloud_cli_${VERSION}_${OS}_${ARCH}.tar.gz
@@ -92,7 +92,7 @@ uzc vm get web-1 -o yaml
 | `snapshot` | `list`, `get`, `create`, `revert`, `delete`, `backup …` |
 | `volume` | `list`, `get`, `create`, `attach`, `detach`, `delete`, `snapshot …`, `backup …` |
 | `network` | `list`, `get`, `create`, `update`, `delete`, `egress …`, `router …`, `vpn-user …` |
-| `vpc` | `list`, `get`, `create`, `rename`, `restart`, `delete`, `acl …` |
+| `vpc` | `list`, `get`, `create`, `rename`, `restart`, `delete`, `acl-list …`, `acl-rule …`, `route …` |
 | `ip` | `list`, `get`, `create`, `delete`, `static-nat`, `firewall …`, `forward …`, `vpn …` |
 | `k8s` | `list`, `get`, `create`, `start`, `stop`, `resize`, `change-plan`, `upgrade`, `versions`, `kubeconfig`, `delete` |
 | `lb` | `list`, `get`, `create`, `add-rule`, `attach`, `delete` |
